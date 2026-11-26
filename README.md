@@ -36,3 +36,10 @@ Logs will be saved in logs/firmware_test.log.
 ✅ Test 1 PASSED: b'OK'
 ✅ Test 2 PASSED: b'LED:ON'
 ❌ Test 3 FAILED: Expected b'LED:OFF' but got b'ERROR'
+```
+
+## Engineering context and validation
+
+Record serial settings, expected responses, timeouts and reproducible test fixtures.
+
+[Engineering portfolio](https://jewel3g.github.io). Production readiness is not independently verified.
