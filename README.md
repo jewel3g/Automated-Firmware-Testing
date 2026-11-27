@@ -43,3 +43,15 @@ Logs will be saved in logs/firmware_test.log.
 Record serial settings, expected responses, timeouts and reproducible test fixtures.
 
 [Engineering portfolio](https://jewel3g.github.io). Production readiness is not independently verified.
+
+## Proposed regression test strategy
+
+| Scenario | Expected evidence |
+|---|---|
+| Nominal command | Exact or explicitly parsed expected response |
+| Timeout | Bounded wait and deterministic failure report |
+| Malformed response | Parser rejects unexpected data |
+| Disconnect/reconnect | Controlled recovery without stale responses |
+| Repeatability | Firmware revision, serial settings and test run ID recorded |
+
+Next steps: separate serial transport from protocol assertions, inject a fake transport for host-side unit tests, add machine-readable results and maintain a hardware-in-the-loop test matrix. These are proposed enhancements, not implemented capabilities.
